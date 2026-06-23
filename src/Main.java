@@ -2,7 +2,7 @@
 public class Main {
 
 
-    public static String determineleapYear(short yearIn) {
+    public static String isLeapYear(short yearIn) {
         //Объявляем метод для определения является ли год високосным (Задача 1)
 
         byte fourthKoeff = 4;
@@ -43,7 +43,7 @@ public class Main {
     }
 
 
-    public static String setDeliveryTime(byte distanceIn) {
+    public static String calculateDeliveryDays(byte distanceIn) {
         //объявляем метод для определения количества дней необходимых для доставки (Задача 3)
         byte firstDistance = 20;
         byte secondDistance = 60;
@@ -75,7 +75,7 @@ public class Main {
         short initialYear = 1584;
 
         if (year >= initialYear) {
-            System.out.println(year + determineleapYear(year));
+            System.out.println(year + isLeapYear(year));
         } else {
             System.out.println("Выберите год после 1584");
         }
@@ -93,7 +93,7 @@ public class Main {
 
         byte deliveryDistance = 95;
 
-        System.out.println(setDeliveryTime(deliveryDistance));
+        System.out.println(calculateDeliveryDays(deliveryDistance));
 
     }
 
